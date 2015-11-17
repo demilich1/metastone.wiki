@@ -13,6 +13,7 @@ Every card must be a .json file as of Metastone's current version. You can edit 
 Step 2-1. Creating a minion
 
 First lets take a look at an already made card to understand the basics of a minion.
+
 {
 	"name": "Wisp",
 	"id": "minion_wisp",
@@ -25,6 +26,7 @@ First lets take a look at an already made card to understand the basics of a min
 	"set": "CLASSIC",
 	"fileFormatVersion": 1
 }
+
 This is the file of a Wisp. You could probably understand just about anything just by observing it but im gonna explain them anyways.
 "name": "Wisp" symbolizes the name that is shown in-game.
 "id": "minion_wisp" the Id of a minion *Note the file name should always be the same as the ID.
