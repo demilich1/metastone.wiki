@@ -105,7 +105,55 @@ Now lets take a look at a more advanced spell, Far Sight.
 
 Here we can see the "spell" function being used again but by a more advanced spell. This time it's activating the very fittingly named `"DrawCardAndDoSomethingSpell"`. This spell draws one (`"value": 1`) card and then casts a second spell (`"ModifyAttributeSpell"`) on the card that reduces the cards Mana cost by three.
 
-Step 2-3. Battlecry minions
+Step 2-3. Minions with Abilities
+
+So, making a Chillwind Yeti is fun and all, but how about minions with effects? Let's take a simple Battlecry minion, Abusive Sergeant:
+
+	{
+		"name": "Abusive Sergeant",
+		"description": "Battlecry: Give a minion +2 Attack this turn.",
+		"id": "minion_abusive_sergeant",
+		"type": "MINION",
+		"rarity": "COMMON",
+		"heroClass": "ANY",
+		"baseManaCost": 1,
+		"baseAttack": 2,
+		"baseHp": 1,
+		"battlecry": {
+			"targetSelection": "MINIONS",
+			"spell": {
+				"class": "TemporaryAttackSpell",
+				"value": 2
+			}
+		},
+		"set": "CLASSIC",
+		"fileFormatVersion": 1
+	}
+
+Battlecries are basically minions that cast a spell when played, as you can see from the `"battlecry"` key. Deathrattles are similar, as you'll see from the Deathrattle minion, Dark Cultist:
+
+	{
+		"baseAttack": 3,
+		"baseHp": 4,
+		"deathrattle": {
+			"class": "BuffSpell",
+			"hpBonus": 3,
+			"target": "FRIENDLY_MINIONS",
+			"randomTarget": true
+		},
+		"id": "minion_dark_cultist",
+		"name": "Dark Cultist",
+		"description": "Deathrattle: Give a random friendly minion +3 Health.",
+		"type": "MINION",
+		"heroClass": "PRIEST",
+		"rarity": "COMMON",
+		"baseManaCost": 3,
+		"collectible": true,
+		"set": "NAXXRAMAS",
+		"fileFormatVersion": 1
+	}
+
+`"deathrattle"` functions almost exactly like `"battlecry"` does, but without the need for `"targetSelection"` or `"spell"`, since deathrattles can never be targeted anyhow!
 
 Step 2-4. Creating a Choose One card
 
@@ -188,6 +236,35 @@ Not only is there is no `"spell"` component, but the `"type"` is also different!
 Our first non-collectible card! You'll notice the the name is pretty weird, but that's okay. It's just to differentiate it from within the Metastone client when you're searching for a card in the Sandbox mode, so players like yourselves don't get confused. This is set up exactly the same as a regular spell.
 
 Step 2-5. Forging a Weapon card
+
+Weapon cards are pretty easily set up, but they have special fields that other cards do not have. Let's look at a more advanced card this time, the Gladiator Bow:
+
+	{
+		"name": "Gladiator's Longbow",
+		"description": "Your hero is Immune while attacking.",
+		"collectible": true,
+		"id": "weapon_gladiators_longbow",
+		"type": "WEAPON",
+		"rarity": "EPIC",
+		"heroClass": "HUNTER",
+		"baseManaCost": 7,
+		"damage": 5,
+		"durability": 2,
+		"onEquip": {
+			"class": "AddAttributeSpell",
+			"target": "FRIENDLY_HERO",
+			"attribute": "IMMUNE_WHILE_ATTACKING"
+		},
+		"onUnequip": {
+			"class": "RemoveAttributeSpell",
+			"target": "FRIENDLY_HERO",
+			"attribute": "IMMUNE_WHILE_ATTACKING"
+		},
+		"set": "CLASSIC",
+		"fileFormatVersion": 1
+	}
+
+A couple new fields! `"durability"`, which is a required field, and `"onEquip"` and `"onUnequip"`, two optional fields which activate a spell when the weapon is equipped or removed. Otherwise, weapons are similar to minions. They can have Battlecries and Deathrattles, or passive effects like Triggers. However, weapons cannot have `"attributes"`.
 
 Step 2-6. Creating Hero Powers
 
