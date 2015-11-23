@@ -40,7 +40,7 @@ This is the file of a Wisp minion card. This is all fairly self-explanatory, but
 `"fileFormatVersion"` should be set to 1. This sets how the file is read by Metastone.
 
 These fields can be in any order, and there are also some other fields as well. For example:
-`"race"` sets the Race of the card. There are so far `"BEAST"`, `"DEMON"`, `"MURLOC"`, and `"PIRATE"` races, but you can certainly add your own or remove the entire line to set a card to no race.
+`"race"` sets the Race of the card. There are so far `"BEAST"`, `"DEMON"`, `"MURLOC"`, `"PIRATE"`, `"MECH"`, and `"TOTEM"` races, or you can remove the entire line to set a card to no race.
 `"collectible": true` makes the card will be visible in the Deck Builder. The default is to set a card as collectible.  
 `"description"` sets the description which the card has under its name in-game. Note: Writing taunt in the description field wont make the card a Taunt card. Do add Taunt, you would need to add
 
@@ -126,6 +126,9 @@ So, making a Chillwind Yeti is fun and all, but how about minions with effects? 
 				"value": 2
 			}
 		},
+		"attributes": {
+			"BATTLECRY": true
+		},
 		"set": "CLASSIC",
 		"fileFormatVersion": 1
 	}
@@ -148,12 +151,15 @@ Battlecries are basically minions that cast a spell when played, as you can see 
 		"heroClass": "PRIEST",
 		"rarity": "COMMON",
 		"baseManaCost": 3,
-		"collectible": true,
+		"collectible": true,,
+		"attributes": {
+			"DEATHRATTLES": true
+		},
 		"set": "NAXXRAMAS",
 		"fileFormatVersion": 1
 	}
 
-`"deathrattle"` functions almost exactly like `"battlecry"` does, but without the need for `"targetSelection"` or `"spell"`, since deathrattles can never be targeted anyhow!
+`"deathrattle"` functions almost exactly like `"battlecry"` does, but without the need for `"targetSelection"` or `"spell"`, since deathrattles can never be targeted anyhow! You should also take note of the `attributes` that are added to each one. That tells the game that this is a Battlecry and/or a Deathrattle minion.
 
 Step 2-4. Creating a Choose One card
 
