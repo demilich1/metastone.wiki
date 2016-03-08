@@ -1,23 +1,18 @@
 # What is Sandbox Mode?
 
-Sandbox Mode is a way for players that are just looking for fun to create crazy scenarios, abritrary decks or just fun silly stuff. 
+Sandbox Mode is a mode where most features of the game can be edited freely. It is useful for testing, bug-fixing, or just having fun.
 
-To enter Sandbox mode, click the button in the bottom of the main menu that reads ''Sandbox Mode'', you'll be taken to a screen where you can select yours, and yours opponents deck. Then press Start to initiate the match.
+To enter Sandbox mode, click the button in the bottom of the main menu that reads "Sandbox Mode", you'll be taken to a screen where you can select yours, and yours opponents deck. Then press Start to initiate the match.
 
-Once you've booted up the match it's gonna be ''Paused'', what do i mean by that? Well once youve booted it up there will be a Sandbox Menu on the right side of the screen and you wont be able to play cards, use spells etc. To resume the game simply press the yellow ''Play'' button. You can press the yellow ''Stop'' button to pause again.
-
-While paused you will ne able to take control of the battlefield in any way possible. Heres an quick overview of all the stuff you can do.
-
+Once you've booted up the match it will be 'Paused'. Click the yellow button in the bottom left hand corner to pause or unpause the game. While the game is paused, actions cannot be taken, so you cannot use your hero power, play cards, attack, or end your turn. You can, however, modify features of the game. Some examples are as follows:
 -Change the mana of a player.
 
--Change an entity's HP, Attack etc.
+-Changing an entity's HP, Attack etc
 
--Edit your hand and deck (For ex replace all cards with Angry Chickens).
+-Editing your hand and deck (allowing you to get cards not normally within your class)
 
--Spawn minions.
+-Spawning minions
 
--Silence minions.
+-Silencing minions
 
--Kill minions.
-
--Go back to the main menu.
+-Killing minions
