@@ -329,7 +329,7 @@ Notes:
 
 You must restart Metastone for any added cards to appear if you had it open while making new cards.
 
-If you encounter a problem where when you start Metastone with something like ''Failed invoking method,'' I suggest you remove the custom cards you have made since the last launch of the Metastone application, put them back in small batches or 1 by 1, and restart Metastone. Do that a while until you encounter the error again. Check the previously added card and check for problems. This should fix most of your ''Failed invoking method'' problems. 
+If you encounter a problem where when you start Metastone with something like ''Failed invoking method,'' the fastest way to tell which card is causing the issue is by going into report.log inside the MetaStone app folder. This log will tell you exactly which card caused the error, and sometimes even where the error was in the code. Once that card is fixed, MetaStone should launch as normal.
 
 As said by demilich, ''card format is subject to change; cards you create now may not work in future versions,'' so be warned.
 
