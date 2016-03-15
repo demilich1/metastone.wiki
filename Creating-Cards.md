@@ -1,16 +1,16 @@
 Made by Chibi1234 an intermediate card creator. Edited by webadict and kairos4242.
 
-Step 1. Finding the folder
+## Step 1. Finding the folder ##
 
 Navigate to your Metastone Install folder located in C:\Users\(Your name here)\AppData\Local\Metastone (Some cases the folder will be placed elsewhere depending on the installation)
 
 Open the folder ''Cards'' and create a folder named whatever you want (I suggest something like ''Custom'' but that's up to you to decide.)
 
-Step 2. Card creation basics
+## Step 2. Card creation basics ##
 
 Every card must be a .json file as of Metastone's current version. You can edit .json files with any text editor but it's recommended to use Notepad++ since it's free, and it works well with Metastone.
 
-Step 2-1. Creating a minion
+### Step 2-1. Creating a minion ###
 
 First lets take a look at an already made card to understand the basics of a minion.
 
@@ -52,7 +52,7 @@ to the card. There are a number of different attributes that can be added to the
 
 There are a few more but those are really advanced like the `"options"`, and we can leave that for a more advanced tutorial.
 
-Step 2-2. Creating a spell
+### Step 2-2. Creating a spell ###
 
 First lets take a look at a simple spell, Fireball.
 
@@ -105,7 +105,7 @@ Now lets take a look at a more advanced spell, Far Sight.
 
 Here we can see the "spell" function being used again but by a more advanced spell. This time it's activating the very fittingly named `"DrawCardAndDoSomethingSpell"`. This spell draws one (`"value": 1`) card and then casts a second spell (`"ModifyAttributeSpell"`) on the card that reduces the cards Mana cost by three.
 
-Step 2-3. Minions with Abilities
+### Step 2-3. Minions with Abilities ###
 
 So, making a Chillwind Yeti is fun and all, but how about minions with effects? Let's take a simple Battlecry minion, Abusive Sergeant:
 
@@ -161,7 +161,7 @@ Battlecries are basically minions that cast a spell when played, as you can see 
 
 `"deathrattle"` functions almost exactly like `"battlecry"` does, but without the need for `"targetSelection"` or `"spell"`, since deathrattles can never be targeted anyhow! You should also take note of the `attributes` that are added to each one. That tells the game that this is a Battlecry and/or a Deathrattle minion.
 
-Step 2-4. Creating a Choose One card
+### Step 2-4. Creating a Choose One card ###
 
 Choose One cards are setup a bit differently in Metastone. Choose One spell cards are given a different type than Choose One minions, which are set as `"MINIONS"`. Let's look at two examples to see the differences, starting with Druid of the Claw.
 
@@ -241,7 +241,7 @@ Not only is there is no `"spell"` component, but the `"type"` is also different!
 
 Our first non-collectible card! You'll notice the the name is pretty weird, but that's okay. It's just to differentiate it from within the Metastone client when you're searching for a card in the Sandbox mode, so players like yourselves don't get confused. This is set up exactly the same as a regular spell.
 
-Step 2-5. Forging a Weapon card
+### Step 2-5. Forging a Weapon card ###
 
 Weapon cards are pretty easily set up, but they have special fields that other cards do not have. Let's look at a more advanced card this time, the Gladiator Bow:
 
@@ -272,7 +272,7 @@ Weapon cards are pretty easily set up, but they have special fields that other c
 
 A couple new fields! `"durability"`, which is a required field, and `"onEquip"` and `"onUnequip"`, two optional fields which activate a spell when the weapon is equipped or removed. Otherwise, weapons are similar to minions. They can have Battlecries and Deathrattles, or passive effects like Triggers. However, weapons cannot have `"attributes"`.
 
-Step 2-6. Creating Hero Powers
+### Step 2-6. Creating Hero Powers ###
 
 Remember when we went through the card `type`s, and I listed `"HERO_POWER"`? How about we take a quick look at the Priest's Lesser Heal:
 
@@ -296,7 +296,7 @@ Remember when we went through the card `type`s, and I listed `"HERO_POWER"`? How
 
 Almost exactly the same as a spell! The only real difference is the `type`. And really, that's all that matters for it, anyhow.
 
-Step 2-7. Bring Up a Hero card
+### Step 2-7. Bring Up a Hero card ###
 
 With a custom Hero Power, we also need a custom Hero, right? The downside is that having a deck with your Hero in it will be a little more tough, since each of the 9 Heroes are fairly hardcoded into the game. The good news is that you CAN make Cards that call them into battle.
 
@@ -318,12 +318,12 @@ Before we do that, how about we look at how a Hero, namely Uther, is setup:
 
 Heroes are rather simplistic, but they have one additional option that no other card has: `"heroPower"`. This let's you choose which Hero Power your Hero starts with.
 
-Step 3. Enjoy
+## Step 3. Enjoy ##
 
 The last thing you have to do now is to launch Metastone.
 
 
-Notes:
+**Notes:**
 
 `set`, `race`, `rarity`, `targetSelection`, and a few others must have an uppercase answer. For example, you cant have `"set": "Classic"`. It will not work. You will need to do `"set": "CLASSIC"` instead.
 
