@@ -1,4 +1,4 @@
-Made by Chibi1234 an intermediate card creator. Edited by webadict.
+Made by Chibi1234 an intermediate card creator. Edited by webadict and kairos4242.
 
 Step 1. Finding the folder
 
