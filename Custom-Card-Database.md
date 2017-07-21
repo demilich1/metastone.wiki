@@ -28,3 +28,6 @@ http://pastebin.com/zizV1UEV
 By kairos4242  
 http://pastebin.com/gze1USFZ
 
+###Vindicator's Shield
+By Watermelon86
+https://pastebin.com/UKrQNGtz
